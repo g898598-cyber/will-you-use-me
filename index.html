@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>쓸 것인가 말 것인가 — AI 인재 성향 스코어</title>
+<meta name="description" content="이력서 대신 AI 대화와 활동으로 성향 점수와 강점·리스크를 1분 만에. 개인은 무료 자가진단, 기업은 동의 기반 인재 리포트." />
+<meta name="theme-color" content="#0B2E22" />
+<meta property="og:title" content="쓸 것인가 말 것인가 — AI 인재 성향 스코어" />
+<meta property="og:description" content="머리 위 숫자처럼 한눈에. 1분 무료 성향 진단 + 기업용 인재 스코어링." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F5132'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='34' font-weight='bold' fill='%23D6F26B' text-anchor='middle'%3E91%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#home" aria-label="쓸 것인가 말 것인가 홈">
+      <span class="brand-mark" aria-hidden="true">91</span>
+      <span class="brand-name">쓸 것인가<em>말 것인가</em></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#home" data-nav="home">홈</a>
+      <a href="#test" data-nav="test">1분 진단</a>
+      <a href="#biz" data-nav="biz">기업용 데모</a>
+      <a href="#pricing" data-nav="pricing">요금제</a>
+    </nav>
+    <a class="btn btn-sm btn-primary header-cta" href="#test">무료 진단</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HOME ============ -->
+  <section class="view is-active" id="view-home" aria-labelledby="home-title">
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>AI 인재 성향 스코어 · 무료 체험</p>
+          <h1 id="home-title">이 사람을<br><span class="hl">쓸 것인가</span>, 말 것인가</h1>
+          <p class="lede">이력서 몇 줄 대신, AI와 나눈 대화와 활동을 봅니다.<br class="pc" />
+          성향 점수와 강점·리스크를 <strong>1분</strong> 만에 한눈에.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" href="#test">1분 무료 진단하기</a>
+            <a class="btn btn-ghost btn-lg" href="#biz">기업용 화면 보기</a>
+          </div>
+          <p class="micro">회원가입 없이 · 결과는 내 브라우저에만 저장 · 정답 없는 성향 테스트</p>
+          <dl class="hero-stats">
+            <div><dt>진단 문항</dt><dd>8개</dd></div>
+            <div><dt>소요 시간</dt><dd>약 1분</dd></div>
+            <div><dt>유형</dt><dd>8종</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="profile-card">
+            <div class="pc-head">
+              <span class="pc-brand">WHO TO USE</span>
+              <span class="pc-live"><i></i>LIVE DEMO</span>
+            </div>
+            <div class="head-stage">
+              <div class="score-bubble"><span id="heroScore">91</span><small>/100</small></div>
+              <div class="score-caret"></div>
+              <div class="avatar">
+                <svg viewBox="0 0 120 120" role="img" aria-label="지원자 실루엣">
+                  <circle cx="60" cy="44" r="24" fill="#CFE9DC"/>
+                  <path d="M16 112c0-24.3 19.7-44 44-44s44 19.7 44 44z" fill="#CFE9DC"/>
+                </svg>
+              </div>
+              <div class="type-chip">TAI · 전략적 개척자</div>
+            </div>
+            <div class="pc-bars">
+              <div class="pbar"><span>창의 기획</span><b>96</b><i style="--v:96%"></i></div>
+              <div class="pbar"><span>실행력</span><b>95</b><i style="--v:95%"></i></div>
+              <div class="pbar"><span>AI 활용</span><b>92</b><i style="--v:92%"></i></div>
+              <div class="pbar"><span>협업</span><b>85</b><i style="--v:85%"></i></div>
+            </div>
+            <div class="pc-foot">
+              <span class="kw">#문제해결</span><span class="kw">#실행력</span><span class="kw warn">#집중력 보완</span>
+            </div>
+          </div>
+          <div class="float-note float-a">동의 기반 분석</div>
+          <div class="float-note float-b">AI 자동 탈락 없음</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="marquee-band" aria-label="진단 예시">
+      <div class="wrap marquee-inner" id="sampleStrip"><!-- js --></div>
+    </div>
+
+    <section class="section how">
+      <div class="wrap">
+        <p class="kicker">HOW IT WORKS</p>
+        <h2>고민은 길게, 판단은 한눈에</h2>
+        <p class="section-lede">성향을 재는 데 이력서는 필요 없습니다. 지금 내가 문제를 푸는 방식이 곧 데이터입니다.</p>
+        <ol class="steps">
+          <li>
+            <span class="step-no">01</span>
+            <h3>1분 자가진단</h3>
+            <p>실제 상황 8문항에 답하면 끝. 정답은 없고, 오래 고민할 필요도 없습니다.</p>
+          </li>
+          <li>
+            <span class="step-no">02</span>
+            <h3>머리 위 숫자</h3>
+            <p>성향 점수 91/100과 유형 배지, 6개 지표가 한 화면에 딱 뜹니다.</p>
+          </li>
+          <li>
+            <span class="step-no">03</span>
+            <h3>성장과 연결</h3>
+            <p>부족한 항목은 레벨업 미션으로, 기업에게는 동의 기반 리포트로 이어집니다.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section dual-band">
+      <div class="wrap dual">
+        <article class="dual-card b2c">
+          <p class="kicker">FOR ME</p>
+          <h3>내 성향, 재미로 끝내지 않기</h3>
+          <ul class="check">
+            <li>유형 배지 · 점수 카드 SNS 공유</li>
+            <li>낮은 항목을 올리는 데일리 미션</li>
+            <li>성장 기록이 곧 나의 역량 포트폴리오</li>
+          </ul>
+          <a class="btn btn-light" href="#test">무료로 진단하기</a>
+        </article>
+        <article class="dual-card b2b">
+          <p class="kicker">FOR TEAM</p>
+          <h3>면접 전에, 30초로 판단하기</h3>
+          <ul class="check">
+            <li>지원자별 점수 · 협업 적합도 · 리스크</li>
+            <li>추천 면접 질문 3개 자동 제안</li>
+            <li>본인 동의 자료만 사용, 최종 판단은 담당자</li>
+          </ul>
+          <a class="btn btn-dark" href="#biz">기업용 데모 보기</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap quote-box">
+        <blockquote>
+          “소설 속 주인공이 사람을 볼 때 머리 위에 숫자가 딱 뜨는 것처럼,
+          이력서를 읽지 않아도 이 사람이 어떤 사람인지 한눈에 보이게.”
+        </blockquote>
+        <p class="quote-src">— 서비스가 지향하는 단 하나의 화면</p>
+        <div class="quote-grid">
+          <div><b>진단</b><span>재미로 들어오고</span></div>
+          <div><b>성장</b><span>성장하기 위해 머물며</span></div>
+          <div><b>증명</b><span>역량을 증명하며 결제한다</span></div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ============ TEST ============ -->
+  <section class="view" id="view-test" aria-labelledby="test-title">
+    <div class="wrap narrow test-wrap">
+      <div class="test-top">
+        <p class="kicker">1분 성향 진단</p>
+        <h1 id="test-title" class="sr-only">1분 성향 진단</h1>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="progressBar">
+          <i id="progressFill"></i>
+        </div>
+        <div class="progress-meta">
+          <span id="progressText">1 / 8</span>
+          <button type="button" class="linkish" id="btnBack" hidden>← 이전 질문</button>
+        </div>
+      </div>
+
+      <div class="quiz-card" id="quizCard">
+        <p class="quiz-index" id="quizIndex">Q1</p>
+        <h2 class="quiz-q" id="quizQuestion">질문을 불러오는 중…</h2>
+        <p class="quiz-sub">가장 가까운 답을 고르세요. 정답은 없습니다.</p>
+        <div class="options" id="options" role="group" aria-labelledby="quizQuestion"></div>
+      </div>
+
+      <div class="analyzing" id="analyzing" hidden aria-live="polite">
+        <div class="radar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p class="analyzing-title">성향을 읽는 중…</p>
+        <p class="analyzing-sub" id="analyzingSub">대화 패턴 정리</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULT ============ -->
+  <section class="view" id="view-result" aria-labelledby="result-title">
+    <div class="wrap result-wrap">
+      <div class="result-head">
+        <p class="kicker">AI PROFILE · 진단 결과</p>
+        <h1 id="result-title">머리 위 숫자</h1>
+        <p class="section-lede">결과는 이 브라우저에만 저장됩니다. 언제든 다시 진단해 보세요.</p>
+      </div>
+
+      <div class="result-grid">
+        <article class="head-card">
+          <div class="hc-stage">
+            <div class="hc-bubble"><span id="resScore">91</span><small>/100</small></div>
+            <div class="score-caret"></div>
+            <div class="avatar avatar-lg">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle cx="60" cy="44" r="24" fill="#CFE9DC"/>
+                <path d="M16 112c0-24.3 19.7-44 44-44s44 19.7 44 44z" fill="#CFE9DC"/>
+              </svg>
+            </div>
+          </div>
+          <div class="hc-type">
+            <span class="type-code" id="resCode">TAI</span>
+            <span class="type-name" id="resType">전략적 개척자</span>
+          </div>
+          <p class="hc-line" id="resLine">생각을 생각으로 끝내지 않는 사람입니다.</p>
+          <div class="hc-tags" id="resTags"></div>
+          <p class="hc-note">UI 설계용 예시 점수 · 실제 서비스에서는 분석 근거와 신뢰 수준을 함께 표시합니다.</p>
+        </article>
+
+        <article class="bars-card">
+          <div class="card-head">
+            <h2>AI의 관점에서 바라본 당신</h2>
+            <span class="chip chip-ghost">6개 지표</span>
+          </div>
+          <div class="bars" id="resBars"></div>
+          <div class="bars-total">
+            <span>종합 평가</span>
+            <b><span id="resTotal">91</span><small> / 100</small></b>
+          </div>
+        </article>
+      </div>
+
+      <div class="result-grid two">
+        <article class="panel">
+          <h2 class="panel-title">강점과 리스크</h2>
+          <p class="panel-sub">강점은 그대로, 리스크는 이름만 알아도 관리가 됩니다.</p>
+          <div class="kw-row" id="resStrengths"></div>
+          <div class="risk-list" id="resRisks"></div>
+        </article>
+        <article class="panel">
+          <h2 class="panel-title">레벨업 미션</h2>
+          <p class="panel-sub">가장 낮은 두 항목을 올리는 이번 주 미션입니다.</p>
+          <ul class="missions" id="resMissions"></ul>
+          <p class="mission-note">미션 체크는 브라우저에만 저장됩니다.</p>
+        </article>
+      </div>
+
+      <div class="share-panel">
+        <div>
+          <h2>결과 카드를 공유해 보세요</h2>
+          <p>유형 배지와 91점 카드가 이미지로 저장됩니다. 친구에게 보내면 그 친구도 1분이면 됩니다.</p>
+        </div>
+        <div class="share-actions">
+          <button type="button" class="btn btn-dark" id="btnDownload">이미지로 저장</button>
+          <button type="button" class="btn btn-outline" id="btnCopy">텍스트 복사</button>
+          <button type="button" class="btn btn-outline" id="btnNativeShare" hidden>공유하기</button>
+          <a class="btn btn-ghost-dark" href="#test" id="btnRetest">다시 진단</a>
+        </div>
+      </div>
+
+      <div class="upsell">
+        <div class="upsell-copy">
+          <span class="chip chip-lime">다음 단계</span>
+          <h2>심층 리포트로 판단 근거까지</h2>
+          <p>지표별 분석 근거, 직무별 역량, 4주 성장 플랜까지. 데모에서는 화면만 미리 보여 드립니다.</p>
+        </div>
+        <div class="upsell-prices">
+          <div class="price-mini"><b>4,900원</b><span>개인 심층 리포트</span></div>
+          <div class="price-mini"><b>월 9,900원</b><span>AI 레벨업 코칭</span></div>
+        </div>
+        <a class="btn btn-primary" href="#biz">기업용 리포트 미리보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BIZ ============ -->
+  <section class="view" id="view-biz" aria-labelledby="biz-title">
+    <div class="wrap biz-wrap">
+      <div class="biz-head">
+        <p class="kicker">B2B DEMO · 채용 담당자용</p>
+        <h1 id="biz-title">지원자 목록에서,<br class="mobile" /> 클릭 한 번</h1>
+        <p class="section-lede">본인이 동의해 제출한 AI 대화·활동 요약만 사용합니다. 점수는 참고 지표이며, 최종 판단은 담당자가 합니다.</p>
+        <div class="biz-warn">AI 자동 탈락 금지 · 민감정보(나이·성별·종교·건강) 미사용 · 점수에는 근거와 신뢰 수준 표시</div>
+      </div>
+
+      <div class="biz-grid">
+        <div class="applicant-list" id="applicantList" role="listbox" aria-label="지원자 목록"></div>
+
+        <article class="judge" id="judgePanel" aria-live="polite">
+          <div class="judge-empty" id="judgeEmpty">
+            <p>왼쪽에서 지원자를 선택하면<br />머리 위 점수와 판단 카드가 열립니다.</p>
+          </div>
+          <div id="judgeBody" hidden></div>
+        </article>
+      </div>
+
+      <section class="section pricing" id="pricing">
+        <p class="kicker">PRICING · 수익 모델</p>
+        <h2>개인은 가볍게, 기업은 필요한 만큼</h2>
+        <p class="section-lede">초기 시장 반응을 확인하기 위한 제안가입니다. 부가세 별도.</p>
+        <div class="price-table-wrap">
+          <table class="price-table">
+            <thead>
+              <tr><th scope="col">상품</th><th scope="col">가격</th><th scope="col">대상</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>기본 자가진단 · 공유 카드</td><td class="free">무료</td><td>전체</td></tr>
+              <tr><td>개인 심층 리포트</td><td>4,900원</td><td>개인</td></tr>
+              <tr><td>직무 역량 리포트</td><td>9,900원</td><td>취업준비생</td></tr>
+              <tr><td>AI 레벨업 코칭</td><td>월 9,900원</td><td>직장인·개인</td></tr>
+              <tr><td>기업용 단건 리포트</td><td>29,000원</td><td>소기업</td></tr>
+              <tr><td>기업 베이직</td><td>월 99,000원</td><td>중소기업</td></tr>
+              <tr><td>기업 프로</td><td>월 299,000원</td><td>채용팀</td></tr>
+              <tr><td>팀 조직 진단</td><td>건당 490,000원</td><td>기업·기관</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="revenue-grid">
+          <article class="rev-card">
+            <span class="chip chip-lime">월 매출 목표 시뮬레이션</span>
+            <p class="rev-total">월 444만 5,000원</p>
+            <ul class="rev-list">
+              <li><span>개인 리포트 200건</span><b>980,000원</b></li>
+              <li><span>레벨업 구독 100명</span><b>990,000원</b></li>
+              <li><span>기업 단건 10건</span><b>290,000원</b></li>
+              <li><span>기업 베이직 10곳</span><b>990,000원</b></li>
+              <li><span>기업 프로 4곳</span><b>1,196,000원</b></li>
+            </ul>
+            <p class="fine">목표 시뮬레이션이며 세금·결제 수수료·AI 운영비 차감 전입니다.</p>
+          </article>
+
+          <article class="zero-card">
+            <span class="chip chip-dark">초기비용 0원 SaaS</span>
+            <h3>매출이 나기 전에는 쓰지 않습니다</h3>
+            <ul class="zero-list">
+              <li><span>웹앱·디자인</span><b>GitHub Pages · HTML/CSS/JS</b></li>
+              <li><span>회원·DB</span><b>Supabase 무료 범위</b></li>
+              <li><span>기본 진단·채점</span><b>자체 알고리즘</b></li>
+              <li><span>공유 카드</span><b>Canvas 자동 생성</b></li>
+              <li><span>심층 분석</span><b>초기 수동 검수</b></li>
+              <li><span>홍보</span><b>유튜브·인스타·블로그</b></li>
+            </ul>
+            <p class="fine">매출 발생 후 자동화 · 유료 AI API는 이후 단계.</p>
+          </article>
+        </div>
+
+        <div class="founder-note">
+          <div>
+            <p class="kicker">정부지원사업 메모</p>
+            <h3>창업도약패키지는 창업 3년 초과 7년 이내</h3>
+            <p>신규 창업이라면 <strong>예비창업패키지</strong>(사업자 등록 전)부터 공략하는 것이 순서입니다. 실제 자격·지원금은 해당 연도 공고 기준입니다.</p>
+          </div>
+          <div class="plan-chips">
+            <span>예비창업패키지</span><span>초기창업패키지</span><span>여성창업경진대회</span><span>서울시 창업지원</span>
+          </div>
+        </div>
+
+        <form class="lead-form" id="leadForm" novalidate>
+          <div class="lead-copy">
+            <h3>기업 도입 문의</h3>
+            <p>데모 단계입니다. 입력 내용은 이 브라우저에만 저장되고 외부로 전송되지 않습니다.</p>
+          </div>
+          <div class="lead-fields">
+            <label>회사명<input type="text" name="company" autocomplete="organization" placeholder="예: ○○테크" /></label>
+            <label>담당자<input type="text" name="name" autocomplete="name" placeholder="성함" /></label>
+            <label>연락처<input type="text" name="contact" inputmode="email" autocomplete="email" placeholder="이메일 또는 전화" /></label>
+            <button type="submit" class="btn btn-primary">도입 문의 접수</button>
+          </div>
+          <p class="form-msg" id="leadMsg" role="status" hidden></p>
+        </form>
+      </section>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">91</span>
+      <div>
+        <b>쓸 것인가 말 것인가</b>
+        <p>사람의 가능성을 발견하고, AI의 가능성을 연결하다.</p>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="바닥 메뉴">
+      <a href="#test">무료 진단</a>
+      <a href="#biz">기업용 데모</a>
+      <a href="#pricing">요금제</a>
+      <a href="#home">처음으로</a>
+    </nav>
+    <p class="footer-fine">본 페이지는 MVP 데모입니다. 표시된 점수와 분석은 UI 설계용 예시이며 실제 평가 결과가 아닙니다. 개인정보는 본인 동의 자료만 사용하고, 채용 판단을 AI가 대신하지 않습니다.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
