@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>미리보기 하네스 · 쓸 것인가 말 것인가</title>
+<style>
+  html,body{margin:0;background:#DDE3DF;font:13px/1.4 -apple-system,"Malgun Gothic",sans-serif;color:#222}
+  .bar{position:fixed;left:0;top:0;right:0;height:44px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#0B2E22;color:#fff;z-index:9}
+  .bar a,.bar button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:7px;padding:5px 10px;font-size:12px;cursor:pointer;text-decoration:none}
+  .bar b{margin-right:8px;font-size:12px;letter-spacing:.08em;color:#D6F26B}
+  .stage{padding:60px 12px 20px}
+  iframe{display:block;border:0;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+  #log{position:fixed;right:8px;top:52px;width:300px;max-height:70vh;overflow:auto;background:#131A16;color:#FF8A80;font:11px/1.5 monospace;padding:10px;border-radius:8px;display:none;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<div class="bar">
+  <b>PREVIEW HARNESS</b>
+  <a href="?w=390&h=844&v=home">390 홈</a>
+  <a href="?w=390&h=844&v=test">390 진단</a>
+  <a href="?w=390&h=844&v=result">390 결과</a>
+  <a href="?w=390&h=844&v=biz">390 기업용</a>
+  <a href="?w=1440&h=900&v=home">1440 홈</a>
+  <a href="?w=1440&h=900&v=biz">1440 기업용</a>
+  <a href="?w=390&h=844&v=home&debug=1">오류 로그</a>
+</div>
+<div class="stage"><iframe id="f"></iframe></div>
+<div id="log"></div>
+<script>
+  var p = new URLSearchParams(location.search);
+  var w = +(p.get('w') || 390), h = +(p.get('h') || 844), v = p.get('v') || 'home';
+  var f = document.getElementById('f');
+  f.style.width = w + 'px'; f.style.height = h + 'px';
+  f.src = '../index.html#' + v;
+  if (p.get('debug')) {
+    var log = document.getElementById('log'); log.style.display = 'block';
+    setInterval(function () {
+      try { log.textContent = 'errors: ' + JSON.stringify(f.contentWindow.__wtuErrors || [], null, 1); }
+      catch (e) { log.textContent = 'cross-origin'; }
+    }, 500);
+  }
+</script>
+</body>
+</html>
