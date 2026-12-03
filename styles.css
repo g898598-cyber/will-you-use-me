@@ -569,7 +569,7 @@ table{border-collapse:collapse;width:100%}
   .biz-head h1{font-size:30px}
   .price-table{min-width:480px;font-size:13px}
   .price-table th,.price-table td{padding:11px 13px}
-  .float-note{font-size:11px;padding:7px 10px}
+  .float-note{display:none}
   .header-cta{display:inline-flex;padding:8px 13px;font-size:13px}
   .brand-name{font-size:14.5px}
   .brand-name em{display:none}

@@ -31,7 +31,7 @@
   var w = +(p.get('w') || 390), h = +(p.get('h') || 844), v = p.get('v') || 'home';
   var f = document.getElementById('f');
   f.style.width = w + 'px'; f.style.height = h + 'px';
-  f.src = '../index.html#' + v;
+  f.src = '../index.html?t=' + Date.now() + '#' + v;
   f.addEventListener('load', function () {
     var st = document.createElement('style');
     st.textContent = 'html{scrollbar-width:none}::-webkit-scrollbar{width:0;height:0}';
