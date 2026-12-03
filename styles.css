@@ -210,14 +210,7 @@ table{border-collapse:collapse;width:100%}
 .pc-foot{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .kw{font-size:11px;font-weight:800;color:var(--green);background:var(--mint-soft);padding:4px 9px;border-radius:99px}
 .kw.warn{color:var(--amber);background:#FBEEDB}
-.float-note{
-  position:absolute;background:#fff;color:var(--ink-2);
-  font-size:12px;font-weight:800;padding:9px 13px;border-radius:12px;
-  box-shadow:var(--shadow-md);white-space:nowrap;
-}
-.float-a{top:12%;left:-4%;transform:rotate(-4deg)}
-.float-b{bottom:9%;right:-3%;transform:rotate(3deg)}
-.float-a::before,.float-b::before{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:var(--mint);top:-4px;right:14px;box-shadow:0 0 0 4px rgba(25,169,116,.15)}
+.pc-trust{margin-top:11px;padding-top:10px;border-top:1px dashed var(--line);font-size:10.5px;font-weight:700;color:var(--muted);text-align:center;letter-spacing:-.01em}
 
 /* marquee */
 .marquee-band{background:var(--paper-2);border-bottom:1px solid var(--line);overflow:hidden}
@@ -528,8 +521,6 @@ table{border-collapse:collapse;width:100%}
   .hero-grid{grid-template-columns:1fr;gap:40px;padding:56px 22px 70px}
   .hero-visual{order:2}
   .profile-card{width:min(100%,350px)}
-  .float-a{left:-6px}
-  .float-b{right:-6px}
   .result-grid,.result-grid.two{grid-template-columns:1fr}
   .biz-grid{grid-template-columns:1fr}
   .judge{position:static;min-height:0}
@@ -574,7 +565,6 @@ table{border-collapse:collapse;width:100%}
   .price-table{min-width:0;font-size:13px}
   .price-table th,.price-table td{padding:11px 13px}
   .price-table th:nth-child(3),.price-table td:nth-child(3){display:none}
-  .float-note{display:none}
   .header-cta{display:inline-flex;padding:8px 13px;font-size:13px}
   .brand-name{font-size:14.5px}
   .brand-name em{display:none}
