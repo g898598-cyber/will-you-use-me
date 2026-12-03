@@ -99,7 +99,7 @@ table{border-collapse:collapse;width:100%}
   font-weight:900;font-size:14px;letter-spacing:-.04em;
   flex:0 0 auto;
 }
-.brand-name{font-weight:800;font-size:16px;letter-spacing:-.02em;display:flex;gap:4px;align-items:baseline;white-space:nowrap}
+.brand-name{font-weight:800;font-size:16px;letter-spacing:-.02em;display:flex;gap:5px;align-items:baseline;white-space:nowrap}
 .brand-name em{font-style:normal;color:var(--lime)}
 .nav{display:flex;gap:24px;font-size:15px;font-weight:600}
 .nav a{color:rgba(255,255,255,.72);padding:6px 0;border-bottom:2px solid transparent}
@@ -568,7 +568,7 @@ table{border-collapse:collapse;width:100%}
   .price-table th,.price-table td{padding:11px 13px}
   .price-table th:nth-child(3),.price-table td:nth-child(3){display:none}
   .header-cta{display:inline-flex;padding:8px 13px;font-size:13px}
-  .brand-name{font-size:13.5px;gap:3px}
+  .brand-name{font-size:14px;gap:5px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
