@@ -172,7 +172,7 @@
     const dims = {};
     DIMS.forEach(function (d) {
       const max = MAXPTS[d.key] || 1;
-      dims[d.key] = clamp(62 + Math.round((pts[d.key] / max) * 36), 62, 98);
+      dims[d.key] = clamp(72 + Math.round(Math.pow(pts[d.key] / max, 0.55) * 26), 72, 98);
     });
 
     const weights = { cre: 0.15, pro: 0.2, exe: 0.2, col: 0.15, ai: 0.15, grit: 0.15 };
@@ -589,6 +589,10 @@
         selectedCandidate = Number(b.getAttribute("data-i"));
         renderApplicants();
         renderJudge();
+        if (window.innerWidth < 980) {
+          const jp = document.getElementById("judgePanel");
+          if (jp) setTimeout(function () { window.scrollTo({ top: jp.getBoundingClientRect().top + window.scrollY - 66, behavior: "smooth" }); }, 80);
+        }
       });
     });
   }
@@ -607,6 +611,7 @@
     const state = decisions[c.name];
 
     body.innerHTML =
+      '<button type="button" class="j-back" id="jBack">← 지원자 목록</button>' +
       '<div class="j-top">' +
         '<div class="j-headline" aria-hidden="true"><span class="j-bubble">' + s + "</span><span class=\"j-caret\"></span>" +
         '<span class="j-avatar"><svg viewBox="0 0 120 120"><circle cx="60" cy="44" r="24" fill="#CFE9DC"/><path d="M16 112c0-24.3 19.7-44 44-44s44 19.7 44 44z" fill="#CFE9DC"/></svg></span></div>' +
@@ -645,6 +650,15 @@
 
     requestAnimationFrame(function () {
       $$("#judgeBody .bar-fill").forEach(function (f) { f.style.width = f.getAttribute("data-w") + "%"; });
+    });
+
+    const back = $("#jBack");
+    if (back) back.addEventListener("click", function () {
+      selectedCandidate = -1;
+      renderApplicants();
+      renderJudge();
+      const lp = document.getElementById("applicantList");
+      if (lp) window.scrollTo({ top: lp.getBoundingClientRect().top + window.scrollY - 70, behavior: "smooth" });
     });
 
     $$("#judgeBody [data-d]").forEach(function (b) {

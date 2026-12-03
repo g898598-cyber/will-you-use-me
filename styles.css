@@ -422,6 +422,8 @@ table{border-collapse:collapse;width:100%}
 
 .judge{background:#fff;border:1px solid var(--line);border-radius:var(--r-xl);padding:26px 28px;box-shadow:var(--shadow-sm);min-height:520px;position:sticky;top:82px}
 .judge-empty{min-height:460px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:14px;line-height:1.7}
+.j-back{display:none;background:none;border:0;color:var(--muted);font-size:12.5px;font-weight:800;padding:0 0 12px;cursor:pointer}
+.j-back:hover{color:var(--ink)}
 .j-top{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
 .j-headline{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;flex:0 0 auto}
 .j-bubble{background:var(--green-3);color:var(--lime);font-weight:900;font-size:26px;letter-spacing:-.04em;padding:3px 13px 5px;border-radius:12px;box-shadow:0 8px 18px rgba(11,46,34,.24)}
@@ -531,6 +533,7 @@ table{border-collapse:collapse;width:100%}
   .result-grid,.result-grid.two{grid-template-columns:1fr}
   .biz-grid{grid-template-columns:1fr}
   .judge{position:static;min-height:0}
+  .j-back{display:inline-flex;align-items:center;gap:4px}
   .judge-empty{min-height:220px}
   .lead-form{grid-template-columns:1fr}
   .revenue-grid{grid-template-columns:1fr}
@@ -551,7 +554,7 @@ table{border-collapse:collapse;width:100%}
   .head-card,.bars-card{padding:22px 20px}
   .share-panel{padding:24px 22px}
   .share-actions{width:100%}
-  .share-actions .btn{flex:1 1 auto}
+  .share-actions .btn{flex:1 1 calc(50% - 4px)}
   .upsell{padding:24px 22px}
   .j-cols{grid-template-columns:1fr}
   .lead-fields{grid-template-columns:1fr}
@@ -568,8 +571,9 @@ table{border-collapse:collapse;width:100%}
   .score-bubble{font-size:34px}
   .hc-bubble{font-size:40px}
   .biz-head h1{font-size:30px}
-  .price-table{min-width:480px;font-size:13px}
+  .price-table{min-width:0;font-size:13px}
   .price-table th,.price-table td{padding:11px 13px}
+  .price-table th:nth-child(3),.price-table td:nth-child(3){display:none}
   .float-note{display:none}
   .header-cta{display:inline-flex;padding:8px 13px;font-size:13px}
   .brand-name{font-size:14.5px}
