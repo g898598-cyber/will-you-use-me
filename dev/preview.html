@@ -32,6 +32,11 @@
   var f = document.getElementById('f');
   f.style.width = w + 'px'; f.style.height = h + 'px';
   f.src = '../index.html#' + v;
+  f.addEventListener('load', function () {
+    var st = document.createElement('style');
+    st.textContent = 'html{scrollbar-width:none}::-webkit-scrollbar{width:0;height:0}';
+    f.contentDocument.head.appendChild(st);
+  });
   if (p.get('debug')) {
     var log = document.getElementById('log'); log.style.display = 'block';
     setInterval(function () {
