@@ -568,8 +568,7 @@ table{border-collapse:collapse;width:100%}
   .price-table th,.price-table td{padding:11px 13px}
   .price-table th:nth-child(3),.price-table td:nth-child(3){display:none}
   .header-cta{display:inline-flex;padding:8px 13px;font-size:13px}
-  .brand-name{font-size:14.5px}
-  .brand-name em{display:none}
+  .brand-name{font-size:13.5px;gap:3px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
