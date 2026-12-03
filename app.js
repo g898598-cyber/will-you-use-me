@@ -417,7 +417,7 @@
     roundRect(ctx, 72, 66, 84, 84, 24); ctx.fill();
     ctx.fillStyle = "#0B2E22";
     ctx.font = "900 38px " + font; ctx.textAlign = "center";
-    ctx.fillText("91", 114, 112);
+    ctx.fillText("쓸", 114, 112);
     ctx.textAlign = "left";
     ctx.fillStyle = "#FFFFFF"; ctx.font = "800 34px " + font;
     ctx.fillText("쓸 것인가 말 것인가", 178, 96);
@@ -472,7 +472,7 @@
     ctx.fillStyle = "#FFFFFF"; ctx.font = "800 28px " + font; ctx.textAlign = "center";
     ctx.fillText("1분이면 나도 진단할 수 있어요", W / 2, 1244);
     ctx.fillStyle = "rgba(255,255,255,.55)"; ctx.font = "600 22px " + font;
-    const url = location.origin.replace(/^https?:\/\//, "") + location.pathname;
+    const url = location.host + location.pathname.replace("index.html", "");
     ctx.fillText(url, W / 2, 1278);
 
     return c;
@@ -566,7 +566,7 @@
     return Math.round(s);
   }
 
-  let selectedCandidate = -1;
+  let selectedCandidate = 0;
   const decisions = {};
 
   function renderApplicants() {

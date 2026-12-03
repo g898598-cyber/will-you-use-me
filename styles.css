@@ -375,6 +375,8 @@ table{border-collapse:collapse;width:100%}
 .share-panel p{color:rgba(255,255,255,.65);font-size:13.5px;margin-top:6px;max-width:480px}
 .share-actions{display:flex;flex-wrap:wrap;gap:8px}
 .share-actions .btn{font-size:14px;padding:11px 18px}
+.share-panel .btn-dark{background:var(--lime);color:var(--green-3);box-shadow:none}
+.share-panel .btn-dark:hover{background:#E4FA8C}
 
 .upsell{
   margin-top:20px;background:linear-gradient(120deg,#F3F8EA,#E6F5D9);
