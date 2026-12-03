@@ -697,16 +697,10 @@
   function renderSamples() {
     const el = $("#sampleStrip");
     if (!el) return;
-    const samples = [
-      { n: "김서연", r: "PM · 91", t: "TAI 전략적 개척자" },
-      { n: "박준호", r: "마케팅 · 88", t: "tAI 현장형 실행가" },
-      { n: "이하늘", r: "데이터 · 84", t: "TAi 신중한 설계자" },
-      { n: "최민지", r: "HR · 86", t: "taI 팀을 살리는 실행가" },
-      { n: "정우성", r: "개발 · 79", t: "tai 조용한 장인" }
-    ];
-    el.innerHTML = samples.map(function (s) {
-      const num = s.r.split(" · ")[1];
-      return '<div class="sample"><span class="s-score">' + num + '</span><span class="s-meta"><b>' + s.n + "</b><small>" + s.t + "</small></span></div>";
+    el.innerHTML = CANDIDATES.map(function (c) {
+      const num = overallOf(c);
+      const t = c.code + " " + TYPES[c.code].name;
+      return '<div class="sample"><span class="s-score">' + num + '</span><span class="s-meta"><b>' + c.name + "</b><small>" + t + "</small></span></div>";
     }).join("");
   }
 
