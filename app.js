@@ -272,7 +272,7 @@
       opts.appendChild(b);
     });
     $("#progressText").textContent = (qIndex + 1) + " / " + QUESTIONS.length;
-    $("#progressFill").style.width = ((qIndex) / QUESTIONS.length * 100) + "%";
+    $("#progressFill").style.width = ((qIndex + 1) / QUESTIONS.length * 100) + "%";
     const bar = $("#progressBar");
     bar.setAttribute("aria-valuenow", String(qIndex));
     $("#btnBack").hidden = qIndex === 0;
